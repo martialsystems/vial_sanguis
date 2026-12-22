@@ -1,6 +1,6 @@
 # Agent notes: vial_sanguis
 
-MIT. Closed-form NumPy generation engine. Inspired by `fly_vial`, not a fork.
+MITNC-1.0. Closed-form NumPy generation engine. Inspired by `fly_vial`, not a fork.
 
 Question: under an explicit diet ladder and an allowed population crash, does a Drosophila-like sponging labellum evolve prestomal-tooth rasping and then a costly bite, and how many generations / how deep a bottleneck does that take?
 
